@@ -1,7 +1,14 @@
-## Unreleased
+## 4.3.1 - 2026-12-01
 - Use logical scroll snap axis in carousel
 - Rebuild resizable on top of resizable-panels-zero
 - Rebuild command on top of cmdk-zero
+- Sync install layout with rails template
+- Fix install generator without a booted app
+- Refactor turbo confirm
+- Prevent month header from wrapping in datepicker
+- Use overflow clip in accordion and progress
+- Restore avatar image aspect-ratio
+- Slide sheet without fading the panel
 - Add agent skill
 
 ## 4.3.0 - 2026-09-20
