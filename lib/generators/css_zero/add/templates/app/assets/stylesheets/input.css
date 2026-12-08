@@ -11,14 +11,16 @@
     padding: var(--input-padding, .25rem .625rem);
   }
 
-  &:is([type="checkbox"], [type="radio"]) {
+  &:is([type="checkbox"], [type="radio"], [type="range"]) {
     accent-color: var(--input-accent-color, var(--color-primary));
-    block-size: var(--input-check-size, var(--size-4));
+  }
+
+  &:is([type="checkbox"], [type="radio"]) {
+    block-size:  var(--input-check-size, var(--size-4));
     inline-size: var(--input-check-size, var(--size-4));
   }
 
   &:is([type="range"]) {
-    accent-color: var(--input-accent-color, var(--color-primary));
     zoom: var(--input-range-zoom, .625);
   }
 
